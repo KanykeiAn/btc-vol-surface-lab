@@ -1,6 +1,6 @@
 __pycache__/
 .pytest_cache/
-data/
+/data/
 results/deribit/
 results/cached/
 cpp/build/
