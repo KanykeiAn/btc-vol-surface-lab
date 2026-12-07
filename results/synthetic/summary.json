@@ -1,0 +1,36 @@
+{
+  "source": "synthetic",
+  "days_fitted": 600,
+  "surface_quality": {
+    "mean_sabr_rmse_vol_pts": 0.3486726265223504,
+    "calendar_violation_rate": 0.0,
+    "butterfly_violation_rate": 0.00028925619834710745,
+    "mean_negative_density_mass": 1.2301288253955738e-13
+  },
+  "forecast": {
+    "n_oos": 437,
+    "oos_r2_base": 0.2625749086907885,
+    "oos_r2_full": 0.2909786068220811,
+    "mse_reduction_full_vs_base": 0.03851740124663405,
+    "dm_t_stat": 1.005647138254266
+  },
+  "strategy": {
+    "always_short": {
+      "sharpe": -1.5086979543809362,
+      "mean_pnl": -14.605342476468374,
+      "hit_rate": 0.6352941176470588,
+      "max_drawdown": -1342.9301665290934,
+      "worst_period": -357.0935081117261,
+      "n_periods": 85
+    },
+    "w2_filtered": {
+      "sharpe": -1.0816770544313596,
+      "mean_pnl": -9.787014619568533,
+      "hit_rate": 0.5176470588235295,
+      "max_drawdown": -1017.1016391943614,
+      "worst_period": -357.0935081117261,
+      "n_periods": 85
+    }
+  },
+  "time_in_market_filtered": 0.7411764705882353
+}
